@@ -1,0 +1,17 @@
+[project]
+name = "mytest-saju-rag"
+version = "0.1.0"
+requires-python = "~=3.12.0"
+# Vercel은 이 목록으로 패키지를 설치해요. 로컬 실습용 requirements.txt와 같은 버전을 유지하세요.
+dependencies = [
+    "streamlit==1.62.0",
+    "websockets==16.1.1",
+    "langchain-core==1.8.5",
+    "langchain-anthropic==1.7.13",
+    "anthropic==2.15.0",
+    "python-dotenv==1.2.4",
+    "rich==15.0.0",
+]
+
+[tool.vercel]
+entrypoint = "vercel_app:app"

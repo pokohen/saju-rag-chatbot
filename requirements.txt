@@ -1,0 +1,7 @@
+langchain-core==1.8.5
+langchain-anthropic==1.7.13
+anthropic==2.15.0
+python-dotenv==1.2.4
+rich==15.0.0
+streamlit==1.62.0
+websockets==16.1.1
